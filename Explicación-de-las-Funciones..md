@@ -9,11 +9,11 @@ Para poder emplearlo en el ejemplo del cartero, el algoritmo busca las casas que
 
 En esta función tratamos de buscar una Permutacion aleatoria desde el numero 1 a un numero que quieran definir, en este caso usaremos de 1 a 5, como se puede apreciar en la imagen, al retornar la permutación con el código nos dará como resultado una permutación en este caso se retornaría (2,3,1,4,5), pero puede dar cualquier otra permutación.
 
-file:///D:/IGNITE/Desktop/Universidad%20Tareas/Permutacion.jpg
+
 
 ## f(puntos, x)
 
-En esta funcion se busca realizar el calculo de la distancia al recorrer los puntos, pero primero hay que conseguir el recorrido respecto a la permutacion, utilizando la permutacion anterior (2,3,1,4,5) se ubican los puntos en un plano Utilizando la expresión (puntos, x), en el cual la variable puntos es una lista que contiene las coordenadas de los puntos, la segunda variable “X”se refiere a la permutación actual.
+En esta función se busca realizar el calculo de la distancia al recorrer los puntos, pero primero hay que conseguir el recorrido respecto a la permutación, utilizando la permutación anterior (2,3,1,4,5) se ubican los puntos en un plano Utilizando la expresión (puntos, x), en el cual la variable puntos es una lista que contiene las coordenadas de los puntos, la segunda variable “X”se refiere a la permutación actual.
 
 (Imagen)
 
