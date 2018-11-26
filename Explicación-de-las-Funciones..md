@@ -7,9 +7,9 @@ Para poder emplearlo en el ejemplo del cartero, el algoritmo busca las casas que
 
 ## Permutacion_aleatoria(n)
 
-En esta función tratamos de buscar una Permutacion aleatoria desde el numero 1 a un numero que quieran definir, en este caso usaremos de 1 a 5, como se puede apreciar en la imagen, al retornar la permutación con el código nos dará como resultado una permutación en este caso se retornaría (2,3,1,4,5), pero puede dar cualquier otra permutación.
+En esta función tratamos de buscar una Permutación aleatoria desde el numero 1 a un numero que quieran definir, en este caso usaremos de 1 a 5, como se puede apreciar en la imagen, al retornar la permutación con el código nos dará como resultado una permutación en este caso se retornaría (2,3,1,4,5), pero puede dar cualquier otra permutación.
 
-![Permutacion](https://www.google.com.mx/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiEhd-gj_PeAhUQZawKHbBcAwAQjRx6BAgBEAU&url=https%3A%2F%2Fes.wikibooks.org%2Fwiki%2F%25C3%2581lgebra%2F%25C3%2581lgebra_combinatoria%2FPermutaci%25C3%25B3n&psig=AOvVaw2sZpBK2nXz2283LH7izlpN&ust=1543358141587671)
+(Imagen)
 
 ## f(puntos, x)
 
@@ -41,7 +41,7 @@ En esta función tiene como objetivo determinar si se necesita hacer un cambio a
 
 En realidad, lo que hace esta formula es simular la probabilidad de lanzar una moneda al aire para decidir si se hace el cambio o no. En pocas palabras esta función solo tiene que ver si el primer recorrido (Solución actual) es el mas optimo de realizar, en caso que no se determina el nuevo recorrido (Solución nueva), todo esto se consigue con la comparación de sus distancias mediante el código.
 
-## actualiza_temp(temperatura_inicial, temperatura_final, número de interaciones)
+## Actualiza_temp(temperatura_inicial, temperatura_final, número de interaciones)
 
 Esta función busca realizar una actualizacion de la temperatura dependiendo del numero de iteraciones, como se puede ver en la imagen.
 
