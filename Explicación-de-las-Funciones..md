@@ -9,7 +9,7 @@ Para poder emplearlo en el ejemplo del cartero, el algoritmo busca las casas que
 
 En esta función tratamos de buscar una Permutacion aleatoria desde el numero 1 a un numero que quieran definir, en este caso usaremos de 1 a 5, como se puede apreciar en la imagen, al retornar la permutación con el código nos dará como resultado una permutación en este caso se retornaría (2,3,1,4,5), pero puede dar cualquier otra permutación.
 
-![Permutaicon](https://alumnosuady-my.sharepoint.com/:i:/g/personal/a18016361_alumnos_uady_mx/Ebs1y7nOMRJFkHjjSmbFSw8BlqioNSos6I5oPMnHeRKWqg?e=SX99Xn)
+![Permutacion](https://northcentralus1-mediap.svc.ms/transform/thumbnail?provider=spo&inputFormat=jpg&cs=fFNQTw&docid=https%3A%2F%2Falumnosuady-my.sharepoint.com%3A443%2F_api%2Fv2.0%2Fdrives%2Fb!5jiDjlkDBU6_xCSfSE2xBoZ3rGHMqPJMo8D1eFIGFRiUO8FkCzg4S4qeJzwClBTo%2Fitems%2F01FMSVKIN3GXF3TTRRCJCZA6HDJJTMKSYP%3Fversion%3DPublished&encodeFailures=1&ctag=%22c%3A%7BB9CB35BB-31CE-4512-9078-E34A66C54B0F%7D%2C2%22&width=958&height=884&srcWidth=&srcHeight=)
 
 ## f(puntos, x)
 
