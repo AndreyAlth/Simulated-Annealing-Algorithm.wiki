@@ -1,4 +1,5 @@
-Por desgracia no puede poner las imágenes por unos errores, pero si quieren leerlo con las imágenes pueden entrar al link que les dejo.(https://alumnosuady-my.sharepoint.com/:w:/g/personal/a18016361_alumnos_uady_mx/EYvaCGkyLMRCqpMUVTYBBOcB0KUsLQUwvxKbsisIEEf8GQ?e=zbCTL3)
+Por desgracia no puede poner las imágenes por unos errores, pero si quieren leerlo con las imágenes pueden entrar al link que les dejo.
+https://alumnosuady-my.sharepoint.com/:w:/g/personal/a18016361_alumnos_uady_mx/EYvaCGkyLMRCqpMUVTYBBOcB0KUsLQUwvxKbsisIEEf8GQ?e=zbCTL3
 
 
 # **Enfriamiento Simulado.**
