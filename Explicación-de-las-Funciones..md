@@ -1,3 +1,6 @@
+Por desgracia no puede poner las imágenes por unos errores, pero si quieren leerlo con las imágenes pueden entrar al link que les dejo.(https://alumnosuady-my.sharepoint.com/:w:/g/personal/a18016361_alumnos_uady_mx/EYvaCGkyLMRCqpMUVTYBBOcB0KUsLQUwvxKbsisIEEf8GQ?e=zbCTL3)
+
+
 # **Enfriamiento Simulado.**
 
 El algoritmo de enfriamiento simulado trata de reducir el recorrido que se realiza para que sea más optimo, utilizare el ejemplo del proyecto de Pasos para explicarlo, en el proyecto se utiliza el problema del cartero, el cual tiene que entregar una serie de cartas a distintas casas, pero para esto realiza un recorrido el cual le obliga a realizar un recorrido muy largo, para esto se aplica el algoritmo de enfriamiento simulado en el cual busca el recorrida más corto.
