@@ -8,4 +8,51 @@ Para poder emplearlo en el ejemplo del cartero, el algoritmo busca las casas que
 ## Permutacion_aleatoria(n)
 
 En esta función tratamos de buscar una Permutacion aleatoria desde el numero 1 a un numero que quieran definir, en este caso usaremos de 1 a 5, como se puede apreciar en la imagen, al retornar la permutación con el código nos dará como resultado una permutación en este caso se retornaría (2,3,1,4,5), pero puede dar cualquier otra permutación.
-![](file:///D:/IGNITE/Desktop/Universidad%20Tareas/Permutacion.jpg)
+
+(Poner Imagen)
+
+## f(puntos, x)
+
+En esta funcion se busca realizar el calculo de la distancia al recorrer los puntos, pero primero hay que conseguir el recorrido respecto a la permutacion, utilizando la permutacion anterior (2,3,1,4,5) se ubican los puntos en un plano Utilizando la expresión (puntos, x), en el cual la variable puntos es una lista que contiene las coordenadas de los puntos, la segunda variable “X”se refiere a la permutación actual.
+
+(Imagen)
+
+Una vez ubicadas conseguimos un recorrido dibujado como se ve en la siguiente imagen.
+
+(Imagen)
+
+Después de recorrer los puntos en el orden correcto, luego se debe calcular la distancia del recorrido utilizando el código, con el código se debe retornar la distancia total del primer punto al ultimo esto lo llamaremos como "Solucion actual".
+
+### Modifica(x,n)
+
+En esta función se toma dos parámetros, el primero es la permutación original obtenida en la función de "permutacion_aletoria", y el segundo es el numero de puntos que ya están determinados. En terminos comunes esta función solo tiene un proposito el cual es la retornación de otra permutación diferente a la original, para poder realizar esto se plantea mediante variables de la siguiente forma:
+* X: es la permutación original en este caso es (2,3,1,4,5).
+* n: son los números de puntos y en total son 5 puntos.
+
+Para poder obtener la modificación se determina mediante el código en el cual la permutacion original se le realiza un swap, un swap es un intercambio de variable en una lista en este caso es en una permutación, luego de realizar el cambio se obtiene una nueva permatación en este caso se cambio el 2 por el lugar 5, como se puede apreciar en la imagen.
+
+(Imagen)
+
+## Cambio(distancia_actual, distancia_nueva, temperatura)
+
+En esta función tiene como objetivo determinar si se necesita hacer un cambio al recorrido llamado "Solución actual", en caso de necesitar el cambio conseguimos un nuevo recorrido por lo general es mas corta este nuevo resultado se conoce como "Solución nueva", todo esto se realiza mediante la formula:
+
+(Formula)
+
+En realidad, lo que hace esta formula es simular la probabilidad de lanzar una moneda al aire para decidir si se hace el cambio o no. En pocas palabras esta función solo tiene que ver si el primer recorrido (Solución actual) es el mas optimo de realizar, en caso que no se determina el nuevo recorrido (Solución nueva), todo esto se consigue con la comparación de sus distancias mediante el código.
+
+## actualiza_temp(temperatura_inicial, temperatura_final, número de interaciones)
+
+Esta función busca realizar una actualizacion de la temperatura dependiendo del numero de iteraciones, como se puede ver en la imagen.
+
+(Imagen)
+
+En la imagen se puede apreciar que los valores los cuales son:
+* Temperatura inicial tiene el valor de 100.
+* Temperatura final es 0.01.
+* Número de interaciones es 15.
+
+Para poder calcular la temperatura actualizada se utiliza la fórmula:
+**temperatura = (temperatura inicial) / (iteraciones)** 
+
+Para calcular solo hay que sustituir los valores en la formula, en este ejemplo se retorna la temperatura con un resultado de 6.66; con el parámetro de temperatura final tiene una función de poner un "Stop" a la función, ya que si la temperatura es mas baja ahí se queda.
