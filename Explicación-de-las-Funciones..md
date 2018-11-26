@@ -9,7 +9,7 @@ Para poder emplearlo en el ejemplo del cartero, el algoritmo busca las casas que
 
 En esta función tratamos de buscar una Permutacion aleatoria desde el numero 1 a un numero que quieran definir, en este caso usaremos de 1 a 5, como se puede apreciar en la imagen, al retornar la permutación con el código nos dará como resultado una permutación en este caso se retornaría (2,3,1,4,5), pero puede dar cualquier otra permutación.
 
-file:///D:/IGNITE/Desktop/Universidad%20Tareas/Permutacion.jpg
+![](file:///D:/IGNITE/Desktop/Universidad%20Tareas/Permutacion.jpg)
 
 ## f(puntos, x)
 
